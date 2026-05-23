@@ -24,6 +24,14 @@ export const Projects: React.FC<ProjectsProps> = ({ id }) => {
       demoLink: "ainda em desenvolvimento",
       codeLink: "https://github.com/rebecafrancog/Projeto_Hotel_Flutter"
     },
+    {
+      title: "Projeto em Flutter - em construção",
+      description: "Plataforma de programa de Fidelização.",
+      tags: ["Dart", "Flutter", "Web", "Android"],
+      image: "https://media.licdn.com/dms/image/v2/D4E2DAQHH6nROszDFbA/profile-treasury-image-shrink_1280_1280/B4EZ21cy8hIwAY-/0/1776865718570?e=1777471200&v=beta&t=iXS8qWaLNFC_a2tADrhlVH2lr83TH1LvBe-8qHYhv28",
+      demoLink: "ainda em desenvolvimento",
+      codeLink: "https://github.com/arthuuurgb/Projeto-Fideliza-o"
+    },
   ];
 
   return (
