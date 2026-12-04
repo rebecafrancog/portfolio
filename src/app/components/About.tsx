@@ -30,7 +30,7 @@ export const About: React.FC<AboutProps> = ({ id }) => {
       role: "Trabalho Voluntário",
       company: "Projeto Família Acolhedora - Prefeitura de João Pessoa",
       period: "Ago-2015 - Presente",
-      description: "Realizo apoio no acolhimento de crianças e adolescentes em situações de risco. Os acolhimentos são realizados em casa, onde convivem com minha família até decisão judicial."
+      description: "Junto com minha família, acolho em casa crianças e adolescentes em situação de risco, oferecendo cuidado, segurança e convivência familiar até a decisão judicial. A experiência fortaleceu minha empatia, responsabilidade e compromisso com causas sociais."
     },
     {
       role: "Cobradora de Transporte (Jovem Aprendiz)",
