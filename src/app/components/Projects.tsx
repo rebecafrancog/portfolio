@@ -9,10 +9,18 @@ interface ProjectsProps {
 export const Projects: React.FC<ProjectsProps> = ({ id }) => {
   const projects = [
     {
+      title: "SETHO - Conectando ONGs, voluntários e doadores",
+      description: "Projeto de TCC (ADS - UNINASSAU): plataforma onde ONGs publicam vagas de voluntariado e recebem doações via Pix, com login Google e IA para escrever as vagas.",
+      tags: ["Next.js", "React", "TypeScript", "Python", "Flask", "PostgreSQL", "Docker"],
+      image: "/setho.png",
+      demoLink: "https://setho.vercel.app/",
+      codeLink: "https://github.com/rebecafrancog/setho"
+    },
+    {
       title: "Meu Treino Ideal",
       description: "Plataforma desenvolvida para construir planos de treino personalizados.",
       tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-      image: "https://media.licdn.com/dms/image/v2/D4D2DAQHNE05i7KWDyQ/profile-treasury-image-shrink_1280_1280/B4DZrGNRxoGgAQ-/0/1764261961798?e=1777467600&v=beta&t=5d-ReZ2O7BZtrC1s1Am_rPbnvWvT9OQbrvDrP7ejhA4",
+      image: "/meu-treino-ideal.png",
       demoLink: "https://meu-treino-ideal-chi.vercel.app/",
       codeLink: "https://github.com/rebecafrancog/meu_treino_ideal.git"
     },
@@ -20,7 +28,7 @@ export const Projects: React.FC<ProjectsProps> = ({ id }) => {
       title: "Projeto em Flutter - em construção",
       description: "Plataforma desenvolvida para gestão de Hotel.",
       tags: ["Dart", "Flutter", "Web", "Android"],
-      image: "https://media.licdn.com/dms/image/v2/D4E2DAQHH6nROszDFbA/profile-treasury-image-shrink_1280_1280/B4EZ21cy8hIwAY-/0/1776865718570?e=1777471200&v=beta&t=iXS8qWaLNFC_a2tADrhlVH2lr83TH1LvBe-8qHYhv28",
+      image: "/flutter-hotel.png",
       demoLink: "ainda em desenvolvimento",
       codeLink: "https://github.com/rebecafrancog/Projeto_Hotel_Flutter"
     },
@@ -28,7 +36,7 @@ export const Projects: React.FC<ProjectsProps> = ({ id }) => {
       title: "Projeto em Flutter - em construção",
       description: "Plataforma de programa de Fidelização.",
       tags: ["Dart", "Flutter", "Web", "Android"],
-      image: "https://media.licdn.com/dms/image/v2/D4E2DAQHH6nROszDFbA/profile-treasury-image-shrink_1280_1280/B4EZ21cy8hIwAY-/0/1776865718570?e=1777471200&v=beta&t=iXS8qWaLNFC_a2tADrhlVH2lr83TH1LvBe-8qHYhv28",
+      image: "/flutter-fidelizacao.png",
       demoLink: "ainda em desenvolvimento",
       codeLink: "https://github.com/arthuuurgb/Projeto-Fideliza-o"
     },
