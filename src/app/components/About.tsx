@@ -12,19 +12,19 @@ export const About: React.FC<AboutProps> = ({ id }) => {
       role: "Agente de Reservas",
       company: "Hotel Village Premium - João Pessoa",
       period: "2026 - Presente",
-      description: "Atuo diretamente com atendimento ao público, realizando reservas conforme a necessidade do cliente, verificando disponibilidade, tarifas e condições, além de fornecer informações detalhadas sobre os serviços oferecidos. Também fico responsável por registrar dados em sistemas, confirmar solicitações e acompanhar possíveis alterações ou cancelamentos."
+      description: "Responsável pelo ciclo completo das reservas: consulta de disponibilidade e tarifas, atendimento ao cliente, registro e atualização de dados no sistema de gestão do hotel e acompanhamento de alterações e cancelamentos. A rotina me deu experiência prática com sistemas, organização de informações e foco nas necessidades do usuário."
     },
     {
       role: "Líder de Recepção",
       company: "Hotel Village Premium - João Pessoa",
       period: "Set-2024 - 2026",
-      description: "Desempenhei a função de supervisão e orientação para com a minha equipe/setor, com o objetivo de promover uma ótima experiência na hospedagem do cliente, com o intuito de que, o próprio sinta-se acolhido e bem atendido."
+      description: "Supervisionei e orientei a equipe de recepção, organizando a rotina do setor para garantir um atendimento de qualidade. O foco era que cada hóspede se sentisse acolhido e bem atendido, o que me deu experiência em liderança, comunicação com a equipe e resolução de problemas."
     },
     {
       role: "Recepcionista",
       company: "Hotel Village Premium - João Pessoa",
       period: "Mar-2022 - Set-2024",
-      description: "Realizei atendimentos com cordialidade e empatia, proporcionando melhor experiência para os hóspedes, orientando sobre serviços, tirando dúvidas e indicando pontos turísticos."
+      description: "Atendimento aos hóspedes com cordialidade e empatia: orientação sobre os serviços do hotel, esclarecimento de dúvidas e indicação de pontos turísticos. A experiência desenvolveu minha comunicação e o olhar atento para as necessidades de cada pessoa."
     },
     {
       role: "Trabalho Voluntário",
