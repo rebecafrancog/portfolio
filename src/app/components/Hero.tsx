@@ -41,11 +41,14 @@ export const Hero: React.FC<HeroProps> = ({ id }) => {
             Tenho experiência com aplicações web em HTML e CSS e apps mobile em Flutter (Dart), além de conhecimentos em Python e Java, 
             o que me permite transitar entre front-end, back-end e mobile. Gosto de entender como as pessoas pensam e se comportam para criar soluções que sejam,
             além de funcionais, fáceis e agradáveis de usar. Neste momento, estou me aprofundando na área de UX, e este portfólio reúne meus projetos e aprendizados nesse caminho.
+          </p>
 
-            (EN) I hold a graduate in Software Development and in Psychology, with experience in customer service and leadership. 
+          <p className="text-gray-400 text-lg max-w-lg leading-relaxed">  
+          (EN) I hold a graduate in Software Development and in Psychology, with experience in customer service and leadership. 
             This combination shapes how I build products. I work with HTML, CSS, Flutter (Dart), Python, and Java, moving between front-end, back-end, and mobile. 
             I'm passionate about understanding how people think and behave to create solutions that are functional, easy, and enjoyable to use. 
             I'm now deepening my knowledge in UX, and this portfolio showcases my projects and learnings along the way
+          </p>
 
 
           <div className="flex flex-wrap gap-4 pt-4">
