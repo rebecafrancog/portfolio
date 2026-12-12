@@ -20,9 +20,6 @@ export const Hero: React.FC<HeroProps> = ({ id }) => {
           transition={{ duration: 0.8 }}
           className="space-y-6"
         >
-          <div className="inline-block px-3 py-1 bg-purple-900/30 border border-purple-800 rounded text-purple-400 text-sm font-medium tracking-wider">
-            SOFTWARE DEVELOPER
-          </div>
           
           <h1 className="text-5xl md:text-7xl font-bold leading-tight">
             Olá. Eu sou a<br/>
@@ -35,13 +32,13 @@ export const Hero: React.FC<HeroProps> = ({ id }) => {
             HTML • CSS • JavaScript • Flutter • Python • React • UX Design
           </h2>
 
-          <p className="text-gray-400 text-lg max-w-lg leading-relaxed mx-auto text-center">
+          <p className="text-gray-400 text-lg max-w-lg leading-relaxed mx-auto text-justify">
             (PT-BR) Sou formada em Análise e Desenvolvimento de Sistemas e em Psicologia com experiência sólida em atendimento ao cliente e liderança, e essa combinação guia a forma como penso e construo produtos.
             Tenho experiência com aplicações web em HTML e CSS e apps mobile em Flutter (Dart), além de conhecimentos em Python e Java, o que me permite transitar entre front-end, back-end e mobile. Gosto de entender como as pessoas pensam e se comportam para criar soluções que sejam, além de funcionais, fáceis e agradáveis de usar. 
             Neste momento, estou me aprofundando na área de UX, e este portfólio reúne meus projetos e aprendizados nesse caminho.
           </p>
 
-          <p className="text-gray-400 text-lg max-w-lg leading-relaxed mx-auto text-center">  
+          <p className="text-gray-400 text-lg max-w-lg leading-relaxed mx-auto text-justify">  
           (EN) I hold a graduate in Software Development and in Psychology, with experience in customer service and leadership. 
             This combination shapes how I build products. I work with HTML, CSS, Flutter (Dart), Python, and Java, moving between front-end, back-end, and mobile. 
             I'm passionate about understanding how people think and behave to create solutions that are functional, easy, and enjoyable to use. 
